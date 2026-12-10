@@ -64,11 +64,15 @@ void exerc4(void) {
         scanf("%d", &score);
 
         // if(score == -1) break;
-        if (score == -1) continue;
+        if (score == -1) break;
         sum += score;
         i++;
         // printf("run\n");
     }
+    if (i == 0) {
+    printf("입력된 점수가 없습니다.\n");
+    return;
+}
     avg = sum / (double)i;
     printf("avg = %lf\n", avg);
 }
