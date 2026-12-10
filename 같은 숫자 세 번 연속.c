@@ -28,10 +28,6 @@ int main(void) {
 		if (streak == 3) {
 			break;
 		}
-
-		if (streak == 3) {
-			break;
-		}
 	}
 
 	printf("숫자 %d가 3번 연속 입력되었습니다.\n", prev);
