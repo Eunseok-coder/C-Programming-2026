@@ -39,10 +39,15 @@ void exerc3(void) {
     n_2 = 0;
 
     printf("input n: ");
-    scanf("%d", &n);
+   scanf("%d", &n);
 
-    if (n == 0)result = n_2;
-    else if (n == 1) result = n_1;
+if (n < 0) {
+    printf("0 이상의 정수를 입력하세요.\n");
+    return;
+}
+
+if (n == 0) result = n_2;
+else if (n == 1) result = n_1;
     else {
         for (int i = 2; i <= n; i++) {
             result = n_1 + n_2;
