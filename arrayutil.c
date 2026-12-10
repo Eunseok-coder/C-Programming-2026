@@ -39,7 +39,7 @@ void dec_to_bin(int* bin, int dec, int size) {
         bin[size] = mod;
         size--;
         dec /= 2;
-        if (size < 0) {
+        if (size < 0 && dec != 0) {
             printf("array is full\n");
             break;
         }
